@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Rebel | Royal Enfield Hunter 350</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Archivo+Narrow:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary": "#313030",
+                    "surface-dim": "#121414",
+                    "surface": "#121414",
+                    "secondary-container": "#474746",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "inverse-surface": "#e2e2e2",
+                    "background": "#121414",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "tertiary-fixed": "#e5e2e1",
+                    "outline-variant": "#5d3f3e",
+                    "surface-container-low": "#1a1c1c",
+                    "inverse-primary": "#bf0029",
+                    "tertiary": "#c8c6c5",
+                    "on-surface-variant": "#e6bdbb",
+                    "on-surface": "#e2e2e2",
+                    "on-tertiary-container": "#fdfaf9",
+                    "outline": "#ad8886",
+                    "surface-container": "#1e2020",
+                    "on-primary-container": "#fffaf9",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-secondary": "#313030",
+                    "inverse-on-surface": "#2f3131",
+                    "primary-container": "#e31837",
+                    "tertiary-container": "#747373",
+                    "surface-container-highest": "#333535",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "on-primary-fixed-variant": "#92001d",
+                    "surface-container-lowest": "#0c0f0f",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-secondary-container": "#b7b5b4",
+                    "surface-tint": "#ffb3b1",
+                    "on-primary-fixed": "#410007",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "surface-variant": "#333535",
+                    "on-tertiary-fixed-variant": "#474646",
+                    "on-background": "#e2e2e2",
+                    "on-primary": "#680011",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdad8",
+                    "secondary": "#c8c6c5",
+                    "primary": "#ffb3b1",
+                    "surface-container-high": "#282a2b",
+                    "surface-bright": "#38393a",
+                    "on-secondary-fixed": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-mobile": "64px",
+                    "section-desktop": "120px",
+                    "base": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Montserrat"],
+                    "display-xl-mobile": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Archivo Narrow"],
+                    "body-md": ["Archivo Narrow"]
+            },
+            "fontSize": {
+                    "display-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "display-xl-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #121414;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(0deg, #121414 0%, rgba(18, 20, 20, 0) 50%, rgba(18, 20, 20, 0.4) 100%);
+        }
+        @keyframes scroll-pulse {
+            0% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(10px); opacity: 0.5; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        .animate-scroll {
+            animation: scroll-pulse 2s infinite ease-in-out;
+        }
+        .masonry {
+            column-count: 2;
+            column-gap: 24px;
+        }
+        @media (max-width: 768px) {
+            .masonry { column-count: 1; }
+        }
+        
+        /* Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent" id="navbar">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full">
+<span class="font-display-xl text-headline-md font-black text-on-surface tracking-tighter uppercase">Urban Rebel</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md uppercase tracking-widest text-primary font-bold border-b-2 border-primary pb-1" href="#">Models</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="#">Specs</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="#">Gallery</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="#">Heritage</a>
+</div>
+<div class="flex gap-4 items-center">
+<button class="hidden lg:block font-label-caps uppercase text-on-surface-variant hover:text-on-surface transition-colors">Configure</button>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-label-caps uppercase hover:brightness-110 transition-all">Book Test Ride</button>
+</div>
+</div>
+<div class="absolute bottom-0 w-full h-[1px] bg-on-surface/10"></div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden" id="hero">
+<div class="absolute inset-0 z-0">
+<img alt="Royal Enfield Hunter 350 Dapper Grey" class="w-full h-full object-cover scale-110 transition-transform duration-75 will-change-transform" id="hero-bg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop w-full max-w-4xl">
+<h1 class="font-display-xl text-display-xl-mobile md:text-display-xl uppercase mb-4 animate-in fade-in slide-in-from-bottom-8 duration-700">Meet the Urban Rebel</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-10 animate-in fade-in slide-in-from-bottom-10 duration-1000">
+                The Royal Enfield Hunter 350 – agile, stylish, and built for the city. Navigate the concrete jungle with unmatched precision.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom-12 duration-1000">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 font-label-caps text-lg uppercase hover:scale-105 transition-transform">Book a Test Ride</button>
+<button class="border border-outline-variant text-on-surface px-10 py-4 font-label-caps text-lg uppercase hover:bg-on-surface/5 transition-colors">Explore Features</button>
+</div>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2">
+<span class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Scroll Down</span>
+<span class="material-symbols-outlined text-primary animate-scroll">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4 reveal">
+<div>
+<span class="font-label-caps text-primary uppercase tracking-widest mb-4 block">Performance &amp; Style</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Engineered for the City</h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md">Every detail of the Hunter 350 is designed to make urban riding effortless and exhilarating.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">enable</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">349cc J-series Engine</h3>
+<p class="font-body-md text-on-surface-variant">The soul of the Hunter. Refined, torquey, and ready for every green light.</p>
+</div>
+<!-- Feature 2 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">opacity</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">Lightweight Urban Design</h3>
+<p class="font-body-md text-on-surface-variant">Agile geometry for flickering through dense traffic with absolute confidence.</p>
+</div>
+<!-- Feature 3 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">airline_seat_recline_extra</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">Comfortable Ergonomics</h3>
+<p class="font-body-md text-on-surface-variant">Upright riding position and low seat height for maximum control and comfort.</p>
+</div>
+<!-- Feature 4 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">security</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">Dual Channel ABS</h3>
+<p class="font-body-md text-on-surface-variant">Safety that doesn't compromise on thrill. Precision braking in all urban conditions.</p>
+</div>
+<!-- Feature 5 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">speed</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">Digital-Analog Cluster</h3>
+<p class="font-body-md text-on-surface-variant">Modern tech meets heritage style. All your stats at a minimalist glance.</p>
+</div>
+<!-- Feature 6 -->
+<div class="glass-card p-8 group hover:border-primary/50 transition-all duration-300 reveal">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">gas_meter</span>
+<h3 class="font-headline-md text-headline-md mb-3 uppercase">Excellent Fuel Efficiency</h3>
+<p class="font-body-md text-on-surface-variant">Ride longer, explore further. Optimized performance for the daily commute.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Showcase: Color Switcher -->
+<section class="py-section-mobile md:py-section-desktop bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-12 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-4">Choose Your Identity</h2>
+<div class="flex flex-wrap justify-center gap-6 mt-8">
+<button class="color-btn flex flex-col items-center gap-2 group" onclick="switchColor('blue', 'https://lh3.googleusercontent.com/aida-public/AB6AXuDKSBpjvzlLl6GjktMJpCq7fRCbOeKzscSd_MOIiUf5ntUIsurL5fWI7oFNCuc0RKIHt9998r_qjk07rEylEHC307d2swKhR_rLNAnLtAN2QBiTb1q4h_q3X7JYH6agZms4j3Hn7gMlye0-koYqSxe28BMK7FezYPlMEv1zj3Q87ouU5b5myNUjysHYDa7aEDRX_oNQLW113mv-GloMhRBVKbTqVNpkMnhsPKU5hvA4-iI9AeJ2OEtg0IudoEgXbJGN39e5D90h194')">
+<div class="w-12 h-12 rounded-full bg-[#1e3a8a] border-4 border-transparent group-hover:border-primary/50 transition-all color-indicator" id="btn-blue"></div>
+<span class="font-label-caps text-xs uppercase text-on-surface-variant">Rebel Blue</span>
+</button>
+<button class="color-btn flex flex-col items-center gap-2 group" onclick="switchColor('red', 'https://lh3.googleusercontent.com/aida-public/AB6AXuC5MJ50Kki8ZjvKMkudw7KWKK15KAUu8hIFQaTfiN1BRBOZtbtTneqOow9TPKVB3w3YxW_5hyXxWimSa2bPHBAV7x4vQ_MgmYUm0yyQIeEbfKkYMsuKWE4RijyZHI7C5ttwAjc6-5CNkdI8ucGd8yRjunfFhhNHuQO3aIPTLiKzWbPDvkhByv3PkqSXuP_Yz6j2b1L1QAld8ZbY6TLLr-V-QELc1vn9tK7ho3xy6PO7SjXOSyWtpIJUXdy2FYVzLEiJVKBBdZU0Imo')">
+<div class="w-12 h-12 rounded-full bg-[#991b1b] border-4 border-transparent group-hover:border-primary/50 transition-all color-indicator" id="btn-red"></div>
+<span class="font-label-caps text-xs uppercase text-on-surface-variant">Rebel Red</span>
+</button>
+<button class="color-btn flex flex-col items-center gap-2 group" onclick="switchColor('white', 'https://lh3.googleusercontent.com/aida-public/AB6AXuBLBjnd2vmihiFEL0e_RekhkHnfJyzLhnWNb3rQ5cotrn_eJAWXM4k7JkUMbDUqFQ5gK-MlA2csYxEwKCUUvlgmHmHZWlojn9sTvrau_xSMOveiLjjaxFcAaUXLb3oK5xAf_1TleedRdvWhZWyJ1IL9STr1VuMRlGxB7585oNnK7Hbn5Ay9FZZTyAfymHheBvMYFtWqwbzcl1R05o1LTe1ape_zT4_91lUixa7l8xvXCJARtXBNnE6ZkPDv-C9wp5OuBoZrodIyltY')">
+<div class="w-12 h-12 rounded-full bg-[#f3f4f6] border-4 border-transparent group-hover:border-primary/50 transition-all color-indicator" id="btn-white"></div>
+<span class="font-label-caps text-xs uppercase text-on-surface-variant">Dapper White</span>
+</button>
+<button class="color-btn flex flex-col items-center gap-2 group" onclick="switchColor('grey', 'https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M')">
+<div class="w-12 h-12 rounded-full bg-[#4b5563] border-4 border-primary transition-all color-indicator" id="btn-grey"></div>
+<span class="font-label-caps text-xs uppercase text-primary">Dapper Grey</span>
+</button>
+</div>
+</div>
+<div class="relative h-[400px] md:h-[600px] w-full rounded-xl overflow-hidden glass-card reveal">
+<img alt="Bike Showcase" class="w-full h-full object-cover transition-opacity duration-500 opacity-100" id="showcase-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M"/>
+</div>
+</div>
+</section>
+<!-- Specifications Section -->
+<section class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface" id="specs-section">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+<div class="w-full lg:w-1/2 reveal">
+<span class="font-label-caps text-primary uppercase tracking-widest mb-4 block">The Blueprint</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-8">Technical Superiority</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-12 border-t border-outline-variant pt-8">
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Displacement</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="349.34">0</span>
+<span class="font-display-xl text-xl md:text-2xl">cc</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Max Power</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="20.2">0</span>
+<span class="font-display-xl text-xl md:text-2xl">BHP</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Max Torque</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="27">0</span>
+<span class="font-display-xl text-xl md:text-2xl">Nm</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Transmission</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="5">0</span>
+<span class="font-display-xl text-xl md:text-2xl">-Speed</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Fuel Tank</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="13">0</span>
+<span class="font-display-xl text-xl md:text-2xl">Litres</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase block mb-1">Kerb Weight</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-xl text-3xl md:text-4xl stat-counter" data-target="181">0</span>
+<span class="font-display-xl text-xl md:text-2xl">kg</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 relative reveal">
+<div class="aspect-square glass-card rounded-full flex items-center justify-center p-8 relative overflow-hidden group">
+<img alt="Detailed View" class="w-full h-auto object-contain transform group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<!-- Floating Info Chip -->
+<div class="absolute -bottom-4 -right-4 glass-card px-6 py-4 rounded-xl border-primary/30">
+<span class="font-label-caps text-primary text-xs uppercase block">Seat Height</span>
+<span class="font-headline-md">800 mm</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Masonry -->
+<section class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-16 text-center reveal">In Its Natural Habitat</h2>
+<div class="masonry space-y-6">
+<div class="overflow-hidden rounded-xl reveal">
+<img alt="Urban Rebel Industrial Setting" class="w-full hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M"/>
+</div>
+<div class="overflow-hidden rounded-xl reveal">
+<img alt="Action shot Rebel Blue" class="w-full hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKSBpjvzlLl6GjktMJpCq7fRCbOeKzscSd_MOIiUf5ntUIsurL5fWI7oFNCuc0RKIHt9998r_qjk07rEylEHC307d2swKhR_rLNAnLtAN2QBiTb1q4h_q3X7JYH6agZms4j3Hn7gMlye0-koYqSxe28BMK7FezYPlMEv1zj3Q87ouU5b5myNUjysHYDa7aEDRX_oNQLW113mv-GloMhRBVKbTqVNpkMnhsPKU5hvA4-iI9AeJ2OEtg0IudoEgXbJGN39e5D90h194"/>
+</div>
+<div class="overflow-hidden rounded-xl reveal">
+<img alt="Close-up Dapper White" class="w-full hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLBjnd2vmihiFEL0e_RekhkHnfJyzLhnWNb3rQ5cotrn_eJAWXM4k7JkUMbDUqFQ5gK-MlA2csYxEwKCUUvlgmHmHZWlojn9sTvrau_xSMOveiLjjaxFcAaUXLb3oK5xAf_1TleedRdvWhZWyJ1IL9STr1VuMRlGxB7585oNnK7Hbn5Ay9FZZTyAfymHheBvMYFtWqwbzcl1R05o1LTe1ape_zT4_91lUixa7l8xvXCJARtXBNnE6ZkPDv-C9wp5OuBoZrodIyltY"/>
+</div>
+<div class="overflow-hidden rounded-xl reveal">
+<img alt="Profile Rebel Red" class="w-full hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5MJ50Kki8ZjvKMkudw7KWKK15KAUu8hIFQaTfiN1BRBOZtbtTneqOow9TPKVB3w3YxW_5hyXxWimSa2bPHBAV7x4vQ_MgmYUm0yyQIeEbfKkYMsuKWE4RijyZHI7C5ttwAjc6-5CNkdI8ucGd8yRjunfFhhNHuQO3aIPTLiKzWbPDvkhByv3PkqSXuP_Yz6j2b1L1QAld8ZbY6TLLr-V-QELc1vn9tK7ho3xy6PO7SjXOSyWtpIJUXdy2FYVzLEiJVKBBdZU0Imo"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-16 text-center reveal">Words from the Streets</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<div class="glass-card p-10 flex flex-col justify-between reveal">
+<div>
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg italic text-on-surface mb-8">"The Hunter 350 is surprisingly flickable. It's the perfect size for weaving through rush hour traffic without breaking a sweat."</p>
+</div>
+<div>
+<h4 class="font-headline-md text-lg uppercase">Marcus Chen</h4>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase">Daily Commuter, London</span>
+</div>
+</div>
+<div class="glass-card p-10 flex flex-col justify-between border-primary/20 reveal">
+<div>
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg italic text-on-surface mb-8">"That J-series engine has such a soul. The thump is there, but it's refined. It's not just a bike; it's a statement piece."</p>
+</div>
+<div>
+<h4 class="font-headline-md text-lg uppercase">Elena Rodriguez</h4>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase">Urban Explorer, Madrid</span>
+</div>
+</div>
+<div class="glass-card p-10 flex flex-col justify-between reveal">
+<div>
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg italic text-on-surface mb-8">"Coming from a heavier cruiser, the lightness here is a revelation. I feel much more connected to the city."</p>
+</div>
+<div>
+<h4 class="font-headline-md text-lg uppercase">Jameson Thorne</h4>
+<span class="font-label-caps text-xs text-on-surface-variant uppercase">Motorcycle Enthusiast, NYC</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ready to Ride CTA -->
+<section class="relative py-section-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Call to Action Background" class="w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw04A8huahOcJMjGtuiMx9NMTXW6oyBZ9wcbHxKLhwcct1Kl89rubAkf7a6H43mK_hxOiu-xCC5vTirubhfxFvGdpcm8QwZX21Pihw_drcEog9OXjJC4N7P8Axyw7bTBK-4FbwyLBosw_AlwqApY_MzjYLlOuKqlS_MKtaHQZuo5_WvMqc8UVLZg--CIr5elPtkgR9Wolrglq1iwA6CWALIs97NZD3OZJR9tXdX4XXyTomFcKpt6tbz5dozghYFYvAEGvvp2E2H2M"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<div class="max-w-2xl reveal">
+<h2 class="font-display-xl text-headline-lg-mobile md:text-display-xl uppercase mb-6">Ready to Ride?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Don't just take our word for it. Experience the agility, style, and performance of the Hunter 350 for yourself.</p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-primary-container text-on-primary-container px-12 py-5 font-label-caps text-xl uppercase hover:scale-105 transition-transform">Book a Test Ride</button>
+<button class="border border-outline text-on-surface px-12 py-5 font-label-caps text-xl uppercase hover:bg-on-surface/5 transition-colors">Find a Dealer</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-section-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-desktop max-w-7xl mx-auto">
+<div class="space-y-6">
+<span class="font-display-xl text-headline-lg font-black text-on-surface uppercase tracking-tighter">Urban Rebel</span>
+<p class="font-body-md text-on-surface-variant">Defining urban motorcycling for the next generation of rebels. Agile, authentic, and built for the concrete jungle.</p>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-primary uppercase">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Dealer Locator</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-primary uppercase">Social</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">camera_alt</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">play_circle</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-primary uppercase">Subscribe</h4>
+<p class="font-body-md text-on-surface-variant">Stay updated on the latest urban adventures.</p>
+<div class="relative">
+<input class="w-full bg-surface border-0 border-b border-outline-variant text-on-surface p-2 focus:ring-0 focus:border-primary transition-colors" placeholder="Your Email" type="email"/>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop mt-20 pt-8 border-t border-outline-variant/30 text-center md:text-left">
+<p class="font-body-md text-on-surface-variant">© 2024 Royal Enfield. Built for the Urban Rebel.</p>
+</div>
+</footer>
+<script>
+    // 1. Interactive Color Swatcher
+    function switchColor(color, imageUrl) {
+        const img = document.getElementById('showcase-img');
+        const indicators = document.querySelectorAll('.color-indicator');
+        const spans = document.querySelectorAll('.color-btn span');
+        
+        // Fade out
+        img.classList.remove('opacity-100');
+        img.classList.add('opacity-0');
+        
+        setTimeout(() => {
+            // Change image
+            img.src = imageUrl;
+            img.classList.remove('opacity-0');
+            img.classList.add('opacity-100');
+            
+            // Update indicator borders
+            indicators.forEach(ind => ind.classList.remove('border-primary'));
+            indicators.forEach(ind => ind.classList.add('border-transparent'));
+            document.getElementById('btn-' + color).classList.remove('border-transparent');
+            document.getElementById('btn-' + color).classList.add('border-primary');
+            
+            // Update label colors
+            spans.forEach(span => span.classList.remove('text-primary'));
+            spans.forEach(span => span.classList.add('text-on-surface-variant'));
+            const activeBtnSpan = document.querySelector(`#btn-${color}`).nextElementSibling;
+            activeBtnSpan.classList.remove('text-on-surface-variant');
+            activeBtnSpan.classList.add('text-primary');
+        }, 300);
+    }
+
+    // 2. Sticky Header Transition
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.remove('bg-transparent', 'py-6');
+            navbar.classList.add('bg-surface/90', 'backdrop-blur-xl', 'py-4');
+        } else {
+            navbar.classList.add('bg-transparent', 'py-6');
+            navbar.classList.remove('bg-surface/90', 'backdrop-blur-xl', 'py-4');
+        }
+    });
+
+    // 3. Scroll Reveal Animations & 4. Animated Statistics
+    const observerOptions = {
+        threshold: 0.15
+    };
+
+    const counterAnimation = (el) => {
+        const target = parseFloat(el.getAttribute('data-target'));
+        const duration = 2000; // 2 seconds
+        const startTime = performance.now();
+        const startValue = 0;
+        
+        const updateCounter = (currentTime) => {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            
+            // Ease out quad
+            const easeProgress = progress * (2 - progress);
+            const currentValue = startValue + (target - startValue) * easeProgress;
+            
+            if (target % 1 === 0) {
+                el.innerText = Math.floor(currentValue);
+            } else {
+                el.innerText = currentValue.toFixed(2);
+            }
+            
+            if (progress < 1) {
+                requestAnimationFrame(updateCounter);
+            }
+        };
+        
+        requestAnimationFrame(updateCounter);
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                
+                // If it contains stats, trigger counter
+                const stats = entry.target.querySelectorAll('.stat-counter');
+                stats.forEach(stat => {
+                    if(!stat.dataset.animated) {
+                        counterAnimation(stat);
+                        stat.dataset.animated = "true";
+                    }
+                });
+                
+                // If the target itself is a stat
+                if(entry.target.classList.contains('stat-counter') && !entry.target.dataset.animated) {
+                    counterAnimation(entry.target);
+                    entry.target.dataset.animated = "true";
+                }
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    document.querySelectorAll('.stat-counter').forEach(el => revealObserver.observe(el));
+
+    // 5. Parallax Hero
+    const heroBg = document.getElementById('hero-bg');
+    window.addEventListener('scroll', () => {
+        const scrollPosition = window.scrollY;
+        // Subtle move up and scale
+        if (scrollPosition < window.innerHeight) {
+            heroBg.style.transform = `translateY(${scrollPosition * 0.4}px) scale(${1.1 + scrollPosition * 0.0001})`;
+        }
+    });
+</script>
+</body></html>
